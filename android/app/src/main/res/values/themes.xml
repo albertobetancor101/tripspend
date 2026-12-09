@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- AppCompat es necesario para el cambio de idioma por aplicación en Android 12 y anteriores -->
+    <style name="Theme.TripSpend" parent="Theme.AppCompat.DayNight.NoActionBar" />
+</resources>

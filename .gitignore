@@ -1,0 +1,35 @@
+# ===== Android / Gradle =====
+android/build/
+.gradle/
+.kotlin/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+
+# ===== Android Studio / IntelliJ =====
+.idea/
+*.iml
+
+# ===== iOS / Xcode =====
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+Pods/
+.build/
+*.ipa
+*.dSYM
+*.dSYM.zip
+
+# ===== Firmas y secretos =====
+*.jks
+*.keystore
+google-services.json
+GoogleService-Info.plist
+
+# ===== Sistema =====
+.DS_Store
+Thumbs.db

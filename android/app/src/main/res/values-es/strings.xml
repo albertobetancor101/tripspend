@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Pestañas -->
+    <string name="tab_expenses">Gastos</string>
+    <string name="tab_map">Mapa</string>
+    <string name="tab_settings">Ajustes</string>
+
+    <!-- Categorías -->
+    <string name="category_food">Comida</string>
+    <string name="category_transport">Transporte</string>
+    <string name="category_lodging">Alojamiento</string>
+    <string name="category_leisure">Ocio</string>
+    <string name="category_shopping">Compras</string>
+
+    <!-- Estados -->
+    <string name="status_converted">Convertido</string>
+    <string name="status_pending">Pendiente de conversión</string>
+    <string name="pending_badge">Pendiente</string>
+
+    <!-- Acciones comunes -->
+    <string name="action_retry">Reintentar</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_save">Guardar</string>
+    <string name="action_delete">Eliminar</string>
+    <string name="action_edit">Editar</string>
+    <string name="action_back">Volver</string>
+    <string name="action_ok">Aceptar</string>
+    <string name="action_close">Cerrar</string>
+    <string name="loading">Cargando…</string>
+
+    <!-- Accesibilidad -->
+    <string name="cd_category">Categoría: %1$s</string>
+    <string name="cd_selected">Seleccionado</string>
+    <string name="cd_expense_item">%1$s. %2$s. %3$s. %4$s</string>
+    <string name="cd_converted_to">Convertido: %1$s</string>
+    <string name="cd_without_location">Sin ubicación</string>
+
+    <!-- Errores -->
+    <string name="error_database">No se pudieron leer los gastos.</string>
+    <string name="error_no_connection">No hay conexión a Internet.</string>
+    <string name="error_timeout">El servicio de divisas ha tardado demasiado en responder.</string>
+    <string name="error_bad_request">La petición de la tasa no es válida (error 400).</string>
+    <string name="error_not_found">No hay cotización para esa fecha (error 404).</string>
+    <string name="error_invalid_input">El servicio no admite esa moneda o fecha (error 422).</string>
+    <string name="error_server">El servicio de divisas no está disponible ahora mismo.</string>
+    <string name="error_unknown">Error inesperado al obtener la tasa de cambio.</string>
+
+    <!-- Lista de gastos (CU2) -->
+    <string name="expenses_title">Gastos</string>
+    <string name="add_expense">Añadir gasto</string>
+    <string name="filter">Filtrar</string>
+    <string name="filter_active">Filtrar (activo)</string>
+    <string name="trip_total">Total del viaje</string>
+    <string name="trip_total_filtered">Total con el filtro</string>
+    <plurals name="pending_excluded">
+        <item quantity="one">%d gasto pendiente de conversión no está incluido.</item>
+        <item quantity="other">%d gastos pendientes de conversión no están incluidos.</item>
+    </plurals>
+    <plurals name="expense_count">
+        <item quantity="one">%d gasto</item>
+        <item quantity="other">%d gastos</item>
+    </plurals>
+    <string name="convert_pending">Convertir pendientes</string>
+    <string name="converting">Convirtiendo…</string>
+    <plurals name="converted_report">
+        <item quantity="one">Se ha convertido %d gasto.</item>
+        <item quantity="other">Se han convertido %d gastos.</item>
+    </plurals>
+    <string name="conversion_failed_with">No se pudo convertir: %1$s</string>
+    <string name="nothing_pending">No hay gastos pendientes.</string>
+    <string name="expenses_empty_title">Aún no hay gastos</string>
+    <string name="expenses_empty_body">Añade tu primer gasto o carga el viaje de ejemplo desde Ajustes.</string>
+    <string name="filter_empty_title">Ningún gasto coincide con el filtro</string>
+    <string name="filter_empty_body">Cambia o quita el filtro para ver más gastos.</string>
+    <string name="day_subtotal">Total del día: %1$s</string>
+
+    <!-- Filtro -->
+    <string name="filter_title">Filtrar gastos</string>
+    <string name="filter_category">Categoría</string>
+    <string name="filter_all_categories">Todas</string>
+    <string name="filter_dates">Fechas</string>
+    <string name="filter_from">Desde</string>
+    <string name="filter_to">Hasta</string>
+    <string name="filter_any_date">Cualquier fecha</string>
+    <string name="filter_pick_dates">Elegir fechas</string>
+    <string name="filter_range">%1$s – %2$s</string>
+    <string name="filter_apply">Aplicar</string>
+    <string name="filter_clear">Quitar filtro</string>
+    <string name="filter_summary_category">Categoría: %1$s</string>
+
+    <!-- Formulario (CU1) -->
+    <string name="form_new_title">Nuevo gasto</string>
+    <string name="form_edit_title">Editar gasto</string>
+    <string name="field_amount">Importe</string>
+    <string name="field_currency">Moneda</string>
+    <string name="field_concept">Concepto</string>
+    <string name="field_category">Categoría</string>
+    <string name="field_date">Fecha</string>
+    <string name="field_place">Lugar (opcional)</string>
+    <string name="field_place_hint">p. ej. Times Square, Nueva York</string>
+    <string name="field_place_help">Al guardar se intentará situar en el mapa.</string>
+    <string name="amount_error_empty">Introduce un importe.</string>
+    <string name="amount_error_nan">Introduce un número válido.</string>
+    <string name="amount_error_not_positive">El importe debe ser mayor que 0.</string>
+    <string name="amount_error_decimals">Usa como máximo 2 decimales.</string>
+    <string name="amount_error_large">El importe es demasiado grande.</string>
+    <string name="concept_error_empty">Introduce un concepto.</string>
+    <string name="choose_currency">Elegir moneda</string>
+    <string name="search_currency">Buscar por código o nombre</string>
+    <string name="conversion_preview_title">Conversión a la moneda base</string>
+    <string name="conversion_result">≈ %1$s</string>
+    <string name="conversion_rate_info">1 %1$s = %2$s %3$s (tasa del %4$s)</string>
+    <string name="conversion_same_currency">Misma moneda que la base: no hace falta convertir.</string>
+    <string name="conversion_loading">Obteniendo la tasa…</string>
+    <string name="conversion_enter_amount">Introduce un importe para ver la conversión.</string>
+    <string name="conversion_can_save_pending">Puedes guardarlo igualmente como pendiente; se convertirá cuando vuelva la conexión.</string>
+    <string name="conversion_error_title">No se pudo obtener la tasa</string>
+    <string name="conversion_error_body">%1$s\n\nPuedes reintentarlo o guardar el gasto como pendiente: se convertirá automáticamente cuando vuelva la conexión.</string>
+    <string name="save_as_pending">Guardar como pendiente</string>
+    <string name="location_section">Ubicación</string>
+    <string name="use_current_location">Usar mi ubicación actual</string>
+    <string name="locating">Obteniendo tu ubicación…</string>
+    <string name="location_obtained">Ubicación actual: %1$s, %2$s</string>
+    <string name="location_saved">Posición en el mapa: %1$s, %2$s</string>
+    <string name="remove_location">Quitar ubicación</string>
+    <string name="location_permission_denied">Permiso de ubicación denegado. Puedes escribir el lugar a mano.</string>
+    <string name="location_unavailable">Tu ubicación no está disponible (GPS desactivado o sin señal). Puedes escribir el lugar a mano.</string>
+    <string name="place_not_found">Gasto guardado. No se encontró el lugar en el mapa, así que no tendrá marcador.</string>
+    <string name="expense_saved">Gasto guardado.</string>
+    <string name="expense_saved_pending">Gasto guardado como pendiente de conversión.</string>
+    <string name="saving">Guardando…</string>
+    <string name="expense_not_found">Este gasto ya no existe.</string>
+
+    <!-- Detalle -->
+    <string name="detail_title">Detalle del gasto</string>
+    <string name="detail_amount">Importe pagado</string>
+    <string name="detail_in_base">Importe en %1$s</string>
+    <string name="detail_rate">Tasa aplicada</string>
+    <string name="detail_rate_value">1 %1$s = %2$s %3$s</string>
+    <string name="detail_rate_date">Fecha de la tasa</string>
+    <string name="detail_status">Estado</string>
+    <string name="detail_date">Fecha</string>
+    <string name="detail_category">Categoría</string>
+    <string name="detail_place">Lugar</string>
+    <string name="detail_coordinates">Coordenadas</string>
+    <string name="detail_not_specified">Sin indicar</string>
+    <string name="detail_pending_info">Este gasto no se suma al total hasta que se convierta.</string>
+    <string name="convert_now">Convertir ahora</string>
+    <string name="expense_converted">Gasto convertido.</string>
+    <string name="delete_confirm_title">¿Eliminar el gasto?</string>
+    <string name="delete_confirm_body">«%1$s» se eliminará definitivamente.</string>
+    <string name="expense_deleted">Gasto eliminado.</string>
+
+    <!-- Mapa (CU3) -->
+    <string name="map_title">Mapa</string>
+    <string name="map_attribution">© colaboradores de OpenStreetMap</string>
+    <string name="map_attribution_cd">Datos del mapa © colaboradores de OpenStreetMap. Abre la página de derechos de autor.</string>
+    <plurals name="map_without_location">
+        <item quantity="one">%d gasto no tiene ubicación y no se muestra.</item>
+        <item quantity="other">%d gastos no tienen ubicación y no se muestran.</item>
+    </plurals>
+    <plurals name="map_markers_shown">
+        <item quantity="one">%d gasto en el mapa</item>
+        <item quantity="other">%d gastos en el mapa</item>
+    </plurals>
+    <string name="map_empty_title">No hay gastos que mostrar</string>
+    <string name="map_empty_body">Aquí aparecerán como marcadores los gastos con ubicación.</string>
+    <string name="map_simple_view">Vista simple (sin mapa de fondo)</string>
+    <string name="map_tiles_view">Vista de mapa</string>
+    <string name="map_fallback_notice">Vista simple: los marcadores se sitúan según su posición, sin mapa de fondo.</string>
+    <string name="map_open_detail">Ver detalle</string>
+    <string name="map_marker_cd">%1$s: %2$s, %3$s. Toca dos veces para verlo.</string>
+    <string name="map_filter_active">Filtro activo</string>
+
+    <!-- Ajustes -->
+    <string name="settings_title">Ajustes</string>
+    <string name="settings_base_currency">Moneda base</string>
+    <string name="settings_base_currency_info">Los totales se muestran en esta moneda. Si la cambias, cada gasto se vuelve a convertir con la tasa de su propia fecha.</string>
+    <string name="settings_change">Cambiar</string>
+    <string name="settings_language">Idioma</string>
+    <string name="language_system">Idioma del sistema</string>
+    <string name="settings_data">Datos</string>
+    <string name="settings_load_demo">Cargar viaje de ejemplo (Nueva York)</string>
+    <string name="settings_load_demo_body">Añade gastos de ejemplo en USD y EUR desde el archivo de semillas.</string>
+    <plurals name="demo_loaded">
+        <item quantity="one">Se ha añadido %d gasto de ejemplo.</item>
+        <item quantity="other">Se han añadido %d gastos de ejemplo.</item>
+    </plurals>
+    <string name="demo_error">No se pudieron cargar los datos de ejemplo.</string>
+    <string name="settings_delete_all">Eliminar todos los gastos</string>
+    <string name="delete_all_confirm_title">¿Eliminar todos los gastos?</string>
+    <string name="delete_all_confirm_body">Esta acción no se puede deshacer.</string>
+    <string name="all_deleted">Se han eliminado todos los gastos.</string>
+    <string name="base_currency_changed">Moneda base cambiada a %1$s.</string>
+    <string name="settings_about">Acerca de</string>
+    <string name="settings_about_body">Tipos de cambio: Frankfurter (frankfurter.dev). Mapa: © colaboradores de OpenStreetMap.</string>
+</resources>
