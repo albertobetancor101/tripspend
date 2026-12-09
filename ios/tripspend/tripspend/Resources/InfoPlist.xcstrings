@@ -1,0 +1,18 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "CFBundleDisplayName" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "TripSpend" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "TripSpend" } }
+      }
+    },
+    "NSLocationWhenInUseUsageDescription" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Your location is used only to save where you made an expense and show it on the map." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Tu ubicación solo se usa para guardar dónde hiciste un gasto y mostrarlo en el mapa." } }
+      }
+    }
+  },
+  "version" : "1.0"
+}

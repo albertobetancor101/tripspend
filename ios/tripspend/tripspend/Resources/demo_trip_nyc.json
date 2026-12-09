@@ -1,0 +1,150 @@
+{
+  "trip": "Nueva York, octubre 2026",
+  "baseCurrency": "EUR",
+  "expenses": [
+    {
+      "concept": "Vuelo Madrid – Nueva York",
+      "amount": "540.00",
+      "currency": "EUR",
+      "category": "TRANSPORT",
+      "date": "2026-10-12"
+    },
+    {
+      "concept": "Taxi desde el aeropuerto JFK",
+      "amount": "70.00",
+      "currency": "USD",
+      "category": "TRANSPORT",
+      "date": "2026-10-12",
+      "rate": "0.89268",
+      "rateDate": "2026-10-12",
+      "place": "JFK Airport, New York",
+      "latitude": 40.6413,
+      "longitude": -73.7781
+    },
+    {
+      "concept": "Hotel en Midtown (4 noches)",
+      "amount": "820.00",
+      "currency": "USD",
+      "category": "LODGING",
+      "date": "2026-10-12",
+      "rate": "0.89268",
+      "rateDate": "2026-10-12",
+      "place": "Midtown Manhattan, New York",
+      "latitude": 40.7549,
+      "longitude": -73.984
+    },
+    {
+      "concept": "Cena en Katz's Delicatessen",
+      "amount": "52.00",
+      "currency": "USD",
+      "category": "FOOD",
+      "date": "2026-10-12",
+      "rate": "0.89268",
+      "rateDate": "2026-10-12",
+      "place": "205 E Houston St, New York",
+      "latitude": 40.7223,
+      "longitude": -73.9874
+    },
+    {
+      "concept": "Desayuno en Chelsea Market",
+      "amount": "18.50",
+      "currency": "USD",
+      "category": "FOOD",
+      "date": "2026-10-13",
+      "rate": "0.89316",
+      "rateDate": "2026-10-13",
+      "place": "Chelsea Market, New York",
+      "latitude": 40.7424,
+      "longitude": -74.0061
+    },
+    {
+      "concept": "Entrada al Empire State Building",
+      "amount": "44.00",
+      "currency": "USD",
+      "category": "LEISURE",
+      "date": "2026-10-13",
+      "rate": "0.89316",
+      "rateDate": "2026-10-13",
+      "place": "Empire State Building, New York",
+      "latitude": 40.7484,
+      "longitude": -73.9857
+    },
+    {
+      "concept": "Tarjeta de metro semanal",
+      "amount": "34.00",
+      "currency": "USD",
+      "category": "TRANSPORT",
+      "date": "2026-10-13",
+      "rate": "0.89316",
+      "rateDate": "2026-10-13",
+      "place": "Grand Central Terminal, New York",
+      "latitude": 40.7527,
+      "longitude": -73.9772
+    },
+    {
+      "concept": "Musical en Broadway",
+      "amount": "129.00",
+      "currency": "USD",
+      "category": "LEISURE",
+      "date": "2026-10-14",
+      "rate": "0.89302",
+      "rateDate": "2026-10-14",
+      "place": "Broadway, New York",
+      "latitude": 40.759,
+      "longitude": -73.9845
+    },
+    {
+      "concept": "Pizza en Joe's Pizza",
+      "amount": "12.00",
+      "currency": "USD",
+      "category": "FOOD",
+      "date": "2026-10-14",
+      "rate": "0.89302",
+      "rateDate": "2026-10-14",
+      "place": "7 Carmine St, New York",
+      "latitude": 40.7306,
+      "longitude": -74.0021
+    },
+    {
+      "concept": "Zapatillas en la Quinta Avenida",
+      "amount": "110.00",
+      "currency": "USD",
+      "category": "SHOPPING",
+      "date": "2026-10-15",
+      "rate": "0.8928",
+      "rateDate": "2026-10-15",
+      "place": "Fifth Avenue, New York",
+      "latitude": 40.7624,
+      "longitude": -73.9738
+    },
+    {
+      "concept": "Barco a la Estatua de la Libertad",
+      "amount": "25.00",
+      "currency": "USD",
+      "category": "LEISURE",
+      "date": "2026-10-15",
+      "rate": "0.8928",
+      "rateDate": "2026-10-15",
+      "place": "Battery Park, New York",
+      "latitude": 40.7016,
+      "longitude": -74.0153
+    },
+    {
+      "concept": "Recuerdos en Times Square",
+      "amount": "23.00",
+      "currency": "USD",
+      "category": "SHOPPING",
+      "date": "2026-10-16",
+      "place": "Times Square, New York",
+      "latitude": 40.758,
+      "longitude": -73.9855
+    },
+    {
+      "concept": "Seguro de viaje",
+      "amount": "35.00",
+      "currency": "EUR",
+      "category": "SHOPPING",
+      "date": "2026-10-16"
+    }
+  ]
+}
